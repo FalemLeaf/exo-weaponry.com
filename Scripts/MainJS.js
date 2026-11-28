@@ -40,12 +40,12 @@ function applyTheme(name) {
 
 let saved = null;
 try { saved = localStorage.getItem('theme'); } catch (e) {}
-const system = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+const system = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 applyTheme(saved in themes ? saved : system);
 
 document.addEventListener('DOMContentLoaded', () => {
   setVideo(root.dataset.theme); 
   const btn = document.getElementById('themeToggle');
   if (btn) btn.addEventListener('click', () =>
-    applyTheme(root.dataset.theme === 'light' ? 'dark' : 'light'));
+    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark'));
 });
