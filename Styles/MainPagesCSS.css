@@ -1,4 +1,6 @@
 @import url(../Styles/Theme.css);
+@import url(../Styles/anims.css);
+
 html{
     scrollbar-color: #c50000 #1E0B0B;
     -webkit-tap-highlight-color: transparent;

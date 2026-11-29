@@ -60,6 +60,6 @@ root,
 
 }
 body{
-    transition: all 0.5s ease, color 0.1s ease;
+    transition: all 0.3s ease, color 0.05s ease;
 
 }
