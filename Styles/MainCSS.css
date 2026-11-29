@@ -2,6 +2,7 @@
 @import url(Theme.css);
 html{
     scrollbar-color: var(--clr-main) var(--clr-bg);
+    
     scroll-behavior: smooth;
     font-family: jetMono;
     scrollbar-width: thin;
