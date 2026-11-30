@@ -1,3 +1,5 @@
+const scriptBase = document.currentScript.src;
+const assets = (path) => new URL(path, scriptBase).href;
 const themes = {
   dark: {
     colors: {
