@@ -42,6 +42,7 @@ body{
             display: flex;
             align-items: center;
             background-image: url(../Assets/Imgs/BgGrid.png);
+            background-image: url(Assets/Imgs/BgGrid.png);
             background-size: 100vw;
             position: fixed;
             opacity: 30%;
