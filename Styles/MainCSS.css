@@ -258,6 +258,11 @@ body{
                         }
                     }
                 }
+                .card {
+                    animation: apear linear;
+                    animation-timeline: view();
+                    animation-range: entry 0% cover 40%;
+                }
             }
             .cardSelection_Mobile{
                 display: none;

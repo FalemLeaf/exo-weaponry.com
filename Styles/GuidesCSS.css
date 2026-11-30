@@ -1,3 +1,50 @@
 body{
+    main{
+        height: auto;
+        .header{
+            display: flex;
+            margin-left: 100px;
+            margin-top: 200px;
+            .head{
+                display: flex;
+                flex-direction: column;
+                align-items: start;
+                img{
+                    width: 300px;
+                }
+                .subtitle{
+                    background: linear-gradient(90deg,var(--clr-mainbg),rgba(0, 0, 0, 0));
+                    border-left: 5px solid var(--clr-main);
+                    font-size: 8px;
+                    width: 590px;
+                    h1{
+                        margin-left: 50px;
+                        font-weight: 50;
+                        color: white;
 
+                    }
+                }
+            }
+        }
+        .contSteps{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin-top: 200px;
+            svg{
+                justify-content: center;
+                display: flex;
+                height: 2000px;
+                opacity: 100%;
+                line{
+                    stroke-opacity: 100%;
+                    stroke: #ff0000;
+                    stroke-width: 2;
+                    stroke-dasharray: 50 25;
+                }
+                
+            }
+        }
+    }
 }
