@@ -5,14 +5,14 @@ const themes = {
     colors: {
 
     },
-    video: '../Assets/Vids/HomeBG.mp4'
+    video: assets('../Assets/Vids/HomeBG.mp4')
 
   },
   light: {
     colors: {
 
     },
-    video: '../Assets/Vids/HomeBG_Light.mp4'
+    video: assets('../Assets/Vids/HomeBG_Light.mkv')
   }
 };
 
