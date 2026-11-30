@@ -36,13 +36,13 @@ body{
             z-index: -100;
             width: 100%;
             transform: scale(1.5);
+            background-repeat:repeat;
 
         }
         .GridBg{
             display: flex;
             align-items: center;
             background-image: url(../Assets/Imgs/BgGrid.png);
-            background-image: url(Assets/Imgs/BgGrid.png);
             background-size: 100vw;
             position: fixed;
             opacity: 30%;
