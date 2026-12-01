@@ -15,15 +15,28 @@
   }
 }
 @keyframes opaPulse {
-    0% {
+  0% {
+    opacity: 50%;
+
+  }
+  50% {
     opacity: 100%;
-    }
-    50% {
-        opacity: 50%;
-    }
-    100% {
-        opacity: 100%;
-    }
+  }
+  100% {
+    opacity: 50%;
+  }
+}
+@keyframes scalePulse {
+  0% {
+    transform: scale(0.75) rotate(0deg);
+
+  }
+  50% {
+    transform: scale(1.25)rotate(180deg);
+  }
+  100% {
+    transform: scale(0.75) rotate(360deg);
+  }
 }
 @keyframes apear{
   0%{
