@@ -5,14 +5,14 @@ const themes = {
     colors: {
 
     },
-    video: assets('../Assets/Vids/HomeBG.mkv')
+    video: assets('../Assets/Imgs/Home/HomeBG_Dark.png')
 
   },
   light: {
     colors: {
 
     },
-    video: assets('../Assets/Vids/HomeBG_Light.mkv')
+    video: assets('../Assets/Imgs/Home/HomeBG_Light.png')
   }
 };
 
@@ -24,8 +24,6 @@ function setVideo(name) {
   const src = themes[name].video;
   if (v.getAttribute('src') === src) return;
   v.src = src;
-  v.load();
-  v.play().catch(() => {});  
 }
 
 function applyTheme(name) {
