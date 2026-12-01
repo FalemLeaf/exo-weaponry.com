@@ -4,6 +4,8 @@
 html{
     scrollbar-color: #c50000 #1E0B0B;
     -webkit-tap-highlight-color: transparent;
+    scroll-behavior: none;
+    overscroll-behavior: none;
     font-family: jetMono;
     scrollbar-width: thin;
     stroke-opacity: 20%;
@@ -30,13 +32,12 @@ body{
         height: 100%;
         top: 0px;
         .MainBg{
-            position: fixed;
+            position: absolute;
             top: 100px;
             opacity: 20%;
             z-index: -100;
             width: 100%;
             transform: scale(1.5);
-            background-repeat:repeat;
 
         }
         .GridBg{

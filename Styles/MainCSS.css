@@ -85,6 +85,7 @@ body{
             padding-bottom: 400px;
 
             .magiCircle{
+                display: none;
                 position: relative;
                 pointer-events: none;
                 justify-content: center;
@@ -95,6 +96,7 @@ body{
                 width: 100%;
                 height: 100%;
                 top: 50px;
+                opacity: 60%;
 
                 img{
                     position: absolute;
