@@ -55,25 +55,35 @@ body{
                     height: 2200px;
                     justify-content: space-between;
                     margin-top: -100px;
-                    .num1{
+                    .num{
                         width: 100px;
                         height: 100px;
                         background-color: rgba(131, 0, 0, 0.2);
                         backdrop-filter: blur(4px);
-                        border: 2px solid Red;
+                        border: 2px solid rgba(255, 0, 0, 0.5);
                         display: flex;
                         justify-content: center;
                         align-items: center;
+                        position: relative;
                         rotate: 45deg;
+                        .corner{
+                            display: inline-block;
+                            width: 120px;
+                            height: 120px;
+                            background-color: red;
+                            mask: url('../Assets/Icons/steps.svg') no-repeat center / contain;
+                            position: absolute;
+                        }
                         h1{
+                            position: absolute;
                             display: flex;
                             align-items: center;
                             justify-content: center;
                             text-align: center;
                             rotate: -45deg;
-                            border: 3px dashed red;
                             width: 100px;
                             height: 100px;
+                            color: white;
                         }
                     }
                     
