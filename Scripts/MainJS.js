@@ -5,7 +5,7 @@ const themes = {
     colors: {
 
     },
-    video: assets('../Assets/Vids/HomeBG.mp4')
+    video: assets('../Assets/Vids/HomeBG.mkv')
 
   },
   light: {
